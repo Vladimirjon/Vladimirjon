@@ -1,125 +1,55 @@
-<h1 align="center">Johann Pasquel</h1>
+<img src="assets/banner.png" alt="From source to decision: Data Engineering and BI (SQL, Python, PostgreSQL, Power BI)" width="100%" />
 
-<p align="center"><strong>Computer Science Engineering student building reliable data systems</strong></p>
+Computer Science student at **Escuela Politécnica Nacional** in Quito, focused on Data Engineering and BI. Looking for internships and junior or part-time remote roles in Data Engineering and Data Analytics. English C1.
 
-<p align="center">Python · SQL · PostgreSQL · Data Engineering · Backend Systems</p>
+[Portfolio](https://vladimirjon.github.io/JohannPasquel_PersonalWebsite/) | [LinkedIn](https://www.linkedin.com/in/johannpasquel/)
 
-<p align="center">
-  Quito, Ecuador ·
-  <a href="https://vladimirjon.github.io/JohannPasquel_PersonalWebsite/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/johannpasquel/">LinkedIn</a>
+### Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/dw-architecture.png"><img src="assets/dw-architecture.png" alt="Architecture of the procurement warehouse: sources, preparation, star schema and planned work" width="100%" /></a><br />
+      <a href="https://github.com/Vladimirjon/ec-gov-procurement-dw"><strong>Public Procurement Data Warehouse</strong></a><br />
+      University team project in progress. Profiled 1,007,920 procurement processes and designed a star schema in Power Query and Power BI; ETL to PostgreSQL pending.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Vladimirjon/fiqa-information-retrieval/main/docs/informe/Arquitectura-JAB-FiQA.png" alt="Financial Information Retrieval (FiQA) architecture" width="100%" /><br />
+      <a href="https://github.com/Vladimirjon/fiqa-information-retrieval"><strong>Financial Information Retrieval (FiQA)</strong></a><br />
+      Technical lead. TF-IDF, BM25, and dense retrieval over 57,638 documents; dense MAP@1000 0.312 vs 0.206 best BM25.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Vladimirjon/NASA_PlanetX_SPHEREX/main/docs/documentacion-tecnica/capturas/viewer.png" alt="COPERNIX viewer" width="100%" /><br />
+      <a href="https://github.com/Vladimirjon/NASA_PlanetX_SPHEREX"><strong>COPERNIX</strong></a><br />
+      NASA Space Apps Challenge 2026 team project, Best Use of Science (Sangolquí). Wrote observation schemas and a validation package; presented the pitch.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Vladimirjon/edutech26-t3-fabatech/main/docs/arquitectura.png" alt="Pórtika architecture" width="100%" /><br />
+      <a href="https://github.com/Vladimirjon/edutech26-t3-fabatech"><strong>Pórtika</strong></a><br />
+      n8n hackathon, school attendance automation. Data contracts, Supabase schema, and n8n workflows.
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://img.shields.io/badge/SQL%2FPostgreSQL-1F3A4D?style=flat&logo=postgresql&logoColor=white" alt="SQL/PostgreSQL" />
+  <img src="https://img.shields.io/badge/Python-1F3A4D?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Power%20BI-1F3A4D?style=flat&logo=powerbi&logoColor=white" alt="Power BI" />
+  <img src="https://img.shields.io/badge/TypeScript-1F3A4D?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-1F3A4D?style=flat&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Docker-1F3A4D?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/n8n-1F3A4D?style=flat&logo=n8n&logoColor=white" alt="n8n" />
 </p>
 
-## About me
+### Experience
 
-I am a Computer Science Engineering student at **Escuela Politécnica Nacional** with practical experience in backend development, relational databases, Linux environments, and workflow automation.
+- **Software Engineer**, Abimatik Medical Instruments (Aug to Dec 2026): offline-capable service reporting app.
+- **Full-stack Developer**, Conservatorio Nacional de Música (Aug to Oct 2026): academic platform migration and grading data model.
+- **IT Intern**, ARCONEL (Jun to Aug 2026): data processing environment on Linux and SQL Server.
 
-I am moving toward **data engineering** because I enjoy the part of software where reliability matters most: acquiring source data, preserving evidence, validating it, modeling relationships, and making the result useful for analytics.
+### Awards
 
-```text
-source → raw evidence → validation → relational storage → transformation → analytics
-```
-
-I am currently looking for internships and junior roles in **data engineering, analytics engineering, and backend data systems**.
-
-## Featured work
-
-### 01 · [Ecuador Public Procurement Data Quality Monitor](https://github.com/Vladimirjon/ec-public-procurement-quality-monitor)
-
-An auditable foundation for preserving and assessing Ecuadorian public-procurement source data.
-
-- Built content-addressed raw storage with SHA-256 integrity verification.
-- Implemented typed source access and PostgreSQL persistence for runs, observations, and audit events.
-- Added checksum-verified migrations, append-only rules, and automated unit and integration tests.
-- Documented explicit boundaries between source evidence, normalized data, and future quality results.
-
-**Status:** active development. The storage and persistence foundations are implemented; end-to-end ingestion and quality reporting are still pending.
-
-`Python` `PostgreSQL` `SQL` `httpx` `psycopg` `Docker` `GitHub Actions`
-
----
-
-### 02 · [Computer Vision Game Reconstruction](https://github.com/Vladimirjon/Captura_automatica_de_posiciones_con_AI_Vision)
-
-End-to-end pipeline for reconstructing physical Amazons matches from images.
-
-- Detects pieces, corrects perspective, reconstructs the board, validates moves, and tracks match state.
-- The YOLOv8-nano model reached **99.38% precision, 100% recall, and 99.50% mAP50** on the project evaluation.
-- Connects model output with deterministic game rules instead of stopping at object detection.
-
-`Python` `YOLOv8` `OpenCV` `Roboflow`
-
----
-
-### 03 · [Distributed Identity and High Availability](https://github.com/Vladimirjon/PasquelJ-MiniIdM)
-
-Identity architecture deployed across three Linux virtual machines.
-
-- Configured replicated OpenLDAP, redundant Kerberos, PKI/TLS, HAProxy, and Keepalived.
-- Designed controlled failure tests that maintained **12/12 successful requests**.
-- Practiced service redundancy, certificate management, health checks, and operational recovery.
-
-`Linux` `OpenLDAP` `Kerberos` `HAProxy` `Keepalived` `PKI/TLS`
-
----
-
-### 04 · [Concurrent Web Server in C](https://github.com/Vladimirjon/PasquelJ-MiniHTTPd)
-
-Single-process HTTP server built around non-blocking TCP I/O and event multiplexing.
-
-- Supports persistent connections, timeouts, static-file delivery, and MIME handling.
-- Includes protections against path traversal and malformed requests.
-- Strengthened my understanding of networking, concurrency, and systems-level failure modes.
-
-`C` `Linux` `TCP` `Non-blocking I/O` `Systems Programming`
-
-## Experience that supports data engineering
-
-### Abimatik Medical Instruments
-
-Built an offline-capable technical-reporting product that turns one structured capture into a PDF, an Excel file based on the official template, and a client email. Implemented synchronized local data, versioned corrections, append-only audit records, and automated delivery workflows.
-
-### Conservatorio Nacional de Música
-
-Developed backend modules and academic reporting flows with NestJS, TypeORM, MySQL, JWT, and Next.js. Unified fragmented grade structures, implemented relational integrity rules, and built reports around enrollment and academic records.
-
-### ARCONEL
-
-Restored and validated an institutional data-processing environment on AlmaLinux using Apache, Python, ODBC, and SQL Server. Also implemented an institutional scheduling workflow with Microsoft Bookings, Forms, and Power Automate.
-
-## Technical toolkit
-
-| Area | Technologies and practices |
-| --- | --- |
-| Data engineering | Python, SQL, PostgreSQL, MySQL, SQL Server, relational modeling, source evidence, data validation |
-| Analytics | Power BI, Power Query, DAX, reproducible reporting |
-| Backend | TypeScript, PHP, NestJS, TypeORM, REST APIs, JWT |
-| Infrastructure | Docker, Linux, Apache, GitHub Actions |
-| Automation | n8n, Power Automate, Microsoft Forms and Bookings |
-
-## How I approach engineering
-
-- Preserve raw evidence before transforming it.
-- Make integrity rules explicit in the data model and persistence layer.
-- Prefer reproducible migrations, automated checks, and observable failures.
-- State project limitations instead of presenting prototypes as finished systems.
-- Keep documentation close to the decisions it explains.
-
-## Recognition and credentials
-
-- **3rd place in Ecuador — IEEEXtreme 19.0**, Team Kiubit.
-- **Cambridge English C1**.
-- **n8n Professional Certificate**, 2026.
-- **Power BI: Data Analysis and Data Modeling**, Santander Open Academy, 2026.
-- **Scrum Fundamentals Certified**, 2025.
-
-## Current focus
-
-- Completing an auditable public-procurement ingestion and quality workflow.
-- Strengthening batch-processing, data-profiling, and PostgreSQL design practices.
-- Building a portfolio where every highlighted project has clear evidence, limitations, and reproducible setup.
-
-<p align="center">
-  <strong>Open to data engineering, analytics engineering, and backend data opportunities.</strong>
-</p>
-
+- **IEEEXtreme**: 9th in Ecuador (edition 20.0, 2026) and 3rd in Ecuador (edition 19.0, 2025).
+- **NASA Space Apps Challenge 2026**: Best Use of Science.
